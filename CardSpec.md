@@ -94,3 +94,6 @@
 * **2. 單一條件 — `repeat until (條件)`** RPU
   * **結構：** `repeat until (條件) { 區塊 }`
   * **邏輯：** 每次執行前先檢查 `條件`：若為 `False` 則執行內部區塊；一旦 `條件` 變為 `True` 立即跳出迴圈。
+
+# Graph
+ - https://atlas.mindmup.com/scratch-cards-190mbv/
